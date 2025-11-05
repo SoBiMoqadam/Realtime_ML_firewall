@@ -1,0 +1,8 @@
+scapy
+NetfilterQueue
+scikit-learn
+numpy
+pandas
+fastapi
+uvicorn
+python-multipart
